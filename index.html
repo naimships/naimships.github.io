@@ -9,16 +9,30 @@
            align-items:center; justify-content:center;
            font-family:-apple-system, sans-serif;
            background:#0b1f33; color:#ffffff; text-align:center; padding:20px; }
+    img { width:260px; max-width:80%; border-radius:16px;
+          box-shadow:0 8px 30px rgba(0,0,0,0.4); margin-bottom:24px; }
     h1 { font-size:3rem; margin:0 0 10px; }
     .tag { color:#9fc3e6; font-size:1.3rem; margin:0 0 30px; }
     .story { max-width:520px; line-height:1.6; color:#d6e6f5; }
+
+    @keyframes rise {
+      from { opacity:0; transform:translateY(30px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    img, h1, .tag, .story { opacity:0; animation:rise 0.9s ease-out forwards; }
+    img    { animation-delay:0.1s; }
+    h1     { animation-delay:0.5s; }
+    .tag   { animation-delay:0.9s; }
+    .story { animation-delay:1.3s; }
+    .last  { animation-delay:1.8s; }
   </style>
 </head>
 <body>
+  <img src="naim.jpg" alt="Naim offshore">
   <h1>Naim</h1>
   <p class="tag">Offshore engineer. Learning to build.</p>
   <p class="story">Eleven years in subsea oil and gas. Now learning to code,
   one step at a time, and sharing the journey along the way.</p>
-  <p class="story">First website: shipped.</p>
+  <p class="story last">First website: shipped.</p>
 </body>
 </html>
